@@ -1,0 +1,6 @@
+{
+  "_comment": "Replace button_5 with coordinates from scripts/show_mouse_position.py on YOUR display at 100% scale",
+  "resolution": "1920x1080",
+  "scale_percent": 100,
+  "button_5": [0, 0]
+}

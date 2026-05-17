@@ -1,0 +1,5 @@
+test_id,description,input_a,input_b,operation,expected
+TC001,Addition of positive integers,2,3,add,5
+TC002,Addition with zero,0,7,add,7
+TC003,Subtraction,10,4,subtract,6
+TC004,Multiplication,3,4,multiply,12
